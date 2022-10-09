@@ -1,2 +1,2 @@
 Welcome to the Steampunk-Game wiki!
-https://github.com/FleetAdmiralJakob/Steampunk-Game/blob/main/assets/README%20Image.png
+![](https://github.com/FleetAdmiralJakob/Steampunk-Game/blob/main/assets/README%20Image.png)
