@@ -1,1 +1,1 @@
-Copyright: Jakob Rössner 2022
+Copyright: [Jakob Rössner](https://github.com/FleetAdmiralJakob) 2022
