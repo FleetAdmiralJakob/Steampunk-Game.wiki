@@ -1,0 +1,1 @@
+Copyright: Jakob Rössner
