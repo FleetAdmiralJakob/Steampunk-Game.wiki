@@ -1,1 +1,1 @@
-Copyright: Jakob Rössner
+Copyright: Jakob Rössner 2022
